@@ -8,7 +8,7 @@ I'm a Computer Science student at Cardiff University, Caver, Sailing instructor 
 I've recently refreshed my github.
 
 ## History
-I started off programming at 10, and then spent time from the age of 12-18 developing games on Roblox, with an emphasis on external web tools to help games to.
+I started off programming at 10, and then spent time from the age of 12-18 developing games on Roblox, with an emphasis on external web tools to help games to more effectively manage themselves with external tooling.
 I am now a member of TechTeam for [ScoutLink](https://scoutlink.net) ([gitlab](https://gitlab.com/scoutlink))
 
 ![stats](https://raw.githubusercontent.com/MobiusCraftFlip/.github/refs/heads/main/images/userstats.svg)
